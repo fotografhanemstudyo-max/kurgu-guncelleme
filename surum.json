@@ -1,8 +1,8 @@
 {
- "surum": "1.9.19",
- "not": "İngilizce eklendi: üstteki English düğmesine basınca bütün program İngilizceye döner.",
- "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.19-Mac-Intel.zip",
- "mac_ozet": "7aad54e0e71463781258b6a89bb06e8461886ba49eeb9af5415b102ad2914159",
- "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.19-Windows.zip",
- "windows_ozet": "a0c133599ca265ed49f9ec89e400c5c59f16f86ba20654622eeaaccd38be2828"
+ "surum": "1.9.20",
+ "not": "Efektler başka adlarıyla da bulunur (light leak, ışık sızıntısı gibi). Timeline'daki işarete tıklayınca efektin adı yazar.",
+ "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.20-Mac-Intel.zip",
+ "mac_ozet": "44f9050369c143838e3659987f2ba3656f65f60038651df91148e946afecd171",
+ "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.20-Windows.zip",
+ "windows_ozet": "deecce9c25452bcb35a41140f66c8092828dcd6b093f3e6cbea7f0427dc74af6"
 }
