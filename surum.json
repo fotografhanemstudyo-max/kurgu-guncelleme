@@ -1,8 +1,8 @@
 {
- "surum": "1.9.5",
- "not": "Seçili videolar birlikte yana kayar: üst satırlarda da V1’de de. Shift ile tıklayarak birden çok seçebilirsiniz.",
- "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.5-Mac-Intel.zip",
- "mac_ozet": "43b5c64051d129a7cd1319cb47f8a0157fb66389589c9f6e2ce692681d49a405",
- "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.5-Windows.zip",
- "windows_ozet": "eefe534bb7b63a3140a3b8a81a9e116346028cac46a41914cd39c8d8d2cd8699"
+ "surum": "1.9.6",
+ "not": "Efekt kutusuna “titreme” yazınca artık titreme her zaman düzeltilir.",
+ "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.6-Mac-Intel.zip",
+ "mac_ozet": "6082168b6138457999198fa1cb9e38ccea5d47e62d286dcd053c98a4b4269a36",
+ "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.6-Windows.zip",
+ "windows_ozet": "62f61b0cee8de5e6cedc6b5e21fdc371ee64cf469833ae5aa8b42f8d4cf824fe"
 }
