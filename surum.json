@@ -1,8 +1,8 @@
 {
- "surum": "1.9.17",
- "not": "Uzayan müziğin sonunda boş yer açılır, sonraki müzik kendi videolarıyla başlar. Tekrar belli olmaz; şarkının dosyası verilirse gerçek devamı çalar.",
- "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.17-Mac-Intel.zip",
- "mac_ozet": "4c0b59d4486d96aa24f8c68bdd0f9ffc6fb28352585899cd0af9068d13ee7590",
- "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.17-Windows.zip",
- "windows_ozet": "d1d29f111aae1918ee316effb688ee3814be36ae203d07cd8a40b4d41bb74436"
+ "surum": "1.9.18",
+ "not": "Müzik uzayınca sonraki bölümün bütün videoları birlikte kayar, müzikle aynı anda başlatılabilir. Açılışta küçük resimler yer değiştirmez.",
+ "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.18-Mac-Intel.zip",
+ "mac_ozet": "5da41598764771eaf6b3caa9bb9855568709c76fa1d11232f9c01f167430a02c",
+ "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.18-Windows.zip",
+ "windows_ozet": "0e795e8a1389aea35ff32004b70e5dea74ecc7622cbdc91156c46881b050f263"
 }
