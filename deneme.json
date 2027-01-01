@@ -1,8 +1,8 @@
 {
- "surum": "1.9.31",
+ "surum": "1.9.32",
  "not": "Videodan nesne silme (çöp kovası gibi). Zaman çizgisinde sürüklerken küçük ön izleme ve yapılan iş görünür.",
- "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.31-Mac-Intel.zip",
- "mac_ozet": "0051fd30c1cb2e4d59acc56d29eb98d5ab571b5d51cce388b1d04962f1deaab6",
- "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.31-Windows.zip",
- "windows_ozet": "990079e83fe84dffeed0787c696ce3523a25cc113508b993fe7d718edc3b3101"
+ "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.32-Mac-Intel.zip",
+ "mac_ozet": "bf7e59ac07202f36c42de692c6850b7a20f9d75a3036fb728fe397a64b3c934b",
+ "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.32-Windows.zip",
+ "windows_ozet": "aaf83274e2c722096e0129876bcf278263c2bd62fd19ff6dfa0132f1767b2453"
 }
