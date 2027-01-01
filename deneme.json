@@ -1,8 +1,8 @@
 {
- "surum": "1.9.30",
- "not": "İki müziği seçmek kolaylaştı: ikisi de sarı çerçeveli görünür, İkisini eşitle en başta durur. Fareyle kutu çizerek de seçilir.",
- "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.30-Mac-Intel.zip",
- "mac_ozet": "d7cdddbc94b8233020bee1b8e0bef491bb60d7be01aa22dbe2e520d4ed404356",
- "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.30-Windows.zip",
- "windows_ozet": "bcadd975b60b8a7fdabe910813d34b913af799271870ec246642f7bd8b6ba2ca"
+ "surum": "1.9.31",
+ "not": "Videodan nesne silme (çöp kovası gibi). Zaman çizgisinde sürüklerken küçük ön izleme ve yapılan iş görünür.",
+ "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.31-Mac-Intel.zip",
+ "mac_ozet": "0051fd30c1cb2e4d59acc56d29eb98d5ab571b5d51cce388b1d04962f1deaab6",
+ "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.31-Windows.zip",
+ "windows_ozet": "990079e83fe84dffeed0787c696ce3523a25cc113508b993fe7d718edc3b3101"
 }
