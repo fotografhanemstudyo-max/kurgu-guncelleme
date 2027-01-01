@@ -1,8 +1,8 @@
 {
- "surum": "1.9.28",
- "not": "Mac'te program açıkken Dock simgesinin altında nokta çıkar. Simgeye basınca pencere öne gelir.",
- "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.28-Mac-Intel.zip",
- "mac_ozet": "44564a5395c61f6347dea0067b833bab454e6efdec00b0b027d1a8e4fc5d750c",
- "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.28-Windows.zip",
- "windows_ozet": "09671c246ecf12a593e36893575202ab48ccfeaafbb3d1bf285ad8618998d922"
+ "surum": "1.9.29",
+ "not": "İki müzik seçilip eşitlenir, aynı yerden birlikte çalar. Her ses kanalı susturulur. Sağ tuşla ses ve video kanalı eklenir.",
+ "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.29-Mac-Intel.zip",
+ "mac_ozet": "41b8a79dc73c27dea0ea5fefd70c86b98cda8f7bf9e48e71bdd7c9f1f902f068",
+ "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.29-Windows.zip",
+ "windows_ozet": "2c8ee2a98407abd42c7e8c92a1e51dada2ef6e151470963f7840f0d2b098b4ae"
 }
