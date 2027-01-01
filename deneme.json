@@ -1,8 +1,8 @@
 {
- "surum": "1.9.27",
- "not": "Kendi şarkınızı filmdeki müzikle eşitler. Müziğin sesi kapatılır. A2'deki şarkı yukarı alınıp müziğin yerine geçer.",
- "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.27-Mac-Intel.zip",
- "mac_ozet": "a846b1f5cdddcc7022f3a2c22526503426c4e7b8eae3a4997b5c99a4de5bae4a",
- "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.27-Windows.zip",
- "windows_ozet": "90981cfaa4659a3fa98c6545605d7e508930cc44a5a88cb1885f4598b2dc877e"
+ "surum": "1.9.28",
+ "not": "Mac'te program açıkken Dock simgesinin altında nokta çıkar. Simgeye basınca pencere öne gelir.",
+ "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.28-Mac-Intel.zip",
+ "mac_ozet": "44564a5395c61f6347dea0067b833bab454e6efdec00b0b027d1a8e4fc5d750c",
+ "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.28-Windows.zip",
+ "windows_ozet": "09671c246ecf12a593e36893575202ab48ccfeaafbb3d1bf285ad8618998d922"
 }
