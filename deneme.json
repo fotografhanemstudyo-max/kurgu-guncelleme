@@ -1,8 +1,8 @@
 {
- "surum": "1.9.49",
- "not": "Otomatik klip: çekimleri atın, program en iyi anları bulup klibi kursun. Bu klibi iyileştir, Dondur ve Aynala eklendi.",
- "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.49-Mac-Intel.zip",
- "mac_ozet": "f24a48c11ab279a1238a9115d29e69507ba7169fa430e13be1bc98c59402986d",
- "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.49-Windows.zip",
- "windows_ozet": "f39c88569a78eb59a7af5ca6790b082e7f9ff5482ee1364e0262d5554d182d7d"
+ "surum": "1.9.50",
+ "not": "Videolar artık programın kendi klasöründe de saklanıyor, tarayıcı silse de kurgu kendiliğinden geri gelir. Eksik dosyalar için tek düğme: Düğün klasörünü göster. Diskte yer azalınca uyarı.",
+ "mac": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.50-Mac-Intel.zip",
+ "mac_ozet": "0bd575d6ff6f7621791b73cae4ec3d887f97bd6eadf32991e9e997121aaf33db",
+ "windows": "https://raw.githubusercontent.com/fotografhanemstudyo-max/kurgu-guncelleme/main/Kurgu-Masasi-1.9.50-Windows.zip",
+ "windows_ozet": "350554091307024262182c6f991b00a6b0ef4a81eb5692dd1f179ae30cdecb8e"
 }
